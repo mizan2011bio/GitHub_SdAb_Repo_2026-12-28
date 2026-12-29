@@ -1,0 +1,14 @@
+# Deposit archives (canonical copy is the Zenodo DOI release)
+*.zip
+
+# Python caches
+__pycache__/
+*.pyc
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+~$*
+
+# Large public raw datasets are cited by accession/DOI in README.md, not redistributed here
+# (e.g. DepMap CRISPRGeneEffect.csv, GEO matrices)

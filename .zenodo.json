@@ -1,0 +1,21 @@
+{
+  "creators": [
+    {
+      "name": "Rahman, Mizanur"
+    }
+  ],
+  "title": "De novo VHH design against the Sonic Hedgehog 5E1 epitope fails pre-registered clash gates despite confident epitope footprints (deposit package)",
+  "description": "Dry-lab deposit package for a gated negative-results study: two Boltz Lab VHH design batches (200 designs) against the ShhN 5E1 epitope, frozen ipTM/clash filters (0 passers), and restrained refinement-QC of all 47 ipTM passers (0/47 clash-free). Includes QC/refinement code, result tables, gate reports, and manuscript source. Data CC BY 4.0; code MIT (see LICENSE.txt).",
+  "license": "CC-BY-4.0",
+  "keywords": [
+    "nanobody",
+    "VHH",
+    "single-domain antibody",
+    "Sonic Hedgehog",
+    "ShhN",
+    "de novo design",
+    "Boltz",
+    "negative results"
+  ],
+  "publication_date": "2026-12-28"
+}
