@@ -1,1 +1,9 @@
-
+gene,rows_found,n_cells_in_filtered_matrix,status,note
+SHH,0,5902,not_present_in_filtered_matrix,"Filtered GSE103322 matrix (5,902 labelled cells) contains no row for this gene; Weeks 1-4 gate check (manuscript Section 2.7)"
+GLI1,0,5902,not_present_in_filtered_matrix,"Filtered GSE103322 matrix (5,902 labelled cells) contains no row for this gene; Weeks 1-4 gate check (manuscript Section 2.7)"
+GLI2,0,5902,not_present_in_filtered_matrix,"Filtered GSE103322 matrix (5,902 labelled cells) contains no row for this gene; Weeks 1-4 gate check (manuscript Section 2.7)"
+PTCH1,0,5902,not_present_in_filtered_matrix,"Filtered GSE103322 matrix (5,902 labelled cells) contains no row for this gene; Weeks 1-4 gate check (manuscript Section 2.7)"
+HHIP,0,5902,not_present_in_filtered_matrix,"Filtered GSE103322 matrix (5,902 labelled cells) contains no row for this gene; Weeks 1-4 gate check (manuscript Section 2.7)"
+SMO,0,5902,not_present_in_filtered_matrix,"Filtered GSE103322 matrix (5,902 labelled cells) contains no row for this gene; Weeks 1-4 gate check (manuscript Section 2.7)"
+IHH,0,5902,not_present_in_filtered_matrix,"Filtered GSE103322 matrix (5,902 labelled cells) contains no row for this gene; Weeks 1-4 gate check (manuscript Section 2.7)"
+DHH,0,5902,not_present_in_filtered_matrix,"Filtered GSE103322 matrix (5,902 labelled cells) contains no row for this gene; Weeks 1-4 gate check (manuscript Section 2.7)"

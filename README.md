@@ -2,6 +2,8 @@
 
 **Author:** Mizanur Rahman · **Date:** 28 December 2026 · **Type:** dry-lab (computational) study, no wet-lab data
 
+> **Status: open research deposit — not peer-reviewed.** This repository (manuscript, data and code) has not undergone peer review and is not a journal publication. All results are computational and hypothesis-generating; no antibody or drug candidate is proposed.
+
 ## Contents
 
 - `manuscript/` — manuscript source (Markdown) and Word file describing the full Anti-ShhN design programme: target gates, hotspot verification, two design batches (200 VHHs), frozen clash QC, and restrained refinement of all 47 ipTM passers. All gates failed; no candidate is proposed.
@@ -9,7 +11,7 @@
   - `batch1_week8_qc_table.csv`, `batch2_week8_qc_table.csv` — per-design ipTM, Binding Confidence, minimum intermolecular distance, clash pair, hotspot contacts, frozen pass flags.
   - `refinement_final_gate_table.csv` — all 47 refined passers (raw/refined distances, Cα displacements, validity, gate result).
   - `hotspots_3mxw_4p5A.csv` — recomputed 5E1 hotspot residues from PDB 3MXW.
-  - `tcga_shh_gate_stats.csv`, `gse103322_target_gene_by_cancerclass.csv` — Week 1–4 target-gate summaries.
+  - `tcga_shh_gate_stats.csv`, `gse103322_target_gene_by_cancerclass.csv` — Week 1–4 target-gate summaries. Note: the GSE103322 file explicitly records that the filtered matrix (5,902 labelled cells) contains no Hedgehog gene rows (SHH/GLI1/GLI2/PTCH1/HHIP/SMO/IHH/DHH searched, 0 found) — an empty result here is a verified finding, not a missing file.
 - `code/` — analysis scripts: batch QC stages/merges, CIF parsing and clash/contact computation, refinement runner (`refine_passers.py`, usage: `python refine_passers.py <start_index> <end_index>` under Python 3.12), refinement merge/gate scripts, and small diagnostic scripts.
 - `reports/` — dated gate reports (Weeks 1–4, Batch 1, Batch 2 redesign, refinement-QC, and the related ML385 fallback context report).
 - `figures/` — manuscript figures (PNG, 300 dpi).
