@@ -1,0 +1,2 @@
+Name,SMILES,vina_affinity,vinardo_affinity,status,note
+TRi1_CID2801235,COC1=NC(=C(C=C1)[N+](=O)[O-])S(=O)(=O)C2=CC=C(C=C2)Cl,-6.291,-4.392,ok,TRi-1 control test per Amendment 2026-12-30; non-covalent dock only (Sec498 absent in 2J3N chain A)

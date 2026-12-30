@@ -1,0 +1,2 @@
+Name,SMILES,vina_affinity,vinardo_affinity,status,note
+TRi1_CID2801235,COC1=NC(=C(C=C1)[N+](=O)[O-])S(=O)(=O)C2=CC=C(C=C2)Cl,-6.879,-4.064,ok,V1 C-tail box (2J3N chain C 497-499 centroid); non-covalent dock only

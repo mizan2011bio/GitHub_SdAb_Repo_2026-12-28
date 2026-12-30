@@ -1,0 +1,13 @@
+{
+ "center": [
+  -21.062235294117645,
+  31.014411764705883,
+  33.91117647058824
+ ],
+ "size": [
+  22,
+  22,
+  22
+ ],
+ "note": "centroid of 2J3N chain-C atoms residues 497-499 (Cys497, Cys498[Sec498 modelled as Cys], Gly499). Frozen V1 protocol 2026-12-30."
+}

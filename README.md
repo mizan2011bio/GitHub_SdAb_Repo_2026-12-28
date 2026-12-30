@@ -15,6 +15,7 @@
 - `code/` — analysis scripts: batch QC stages/merges, CIF parsing and clash/contact computation, refinement runner (`refine_passers.py`, usage: `python refine_passers.py <start_index> <end_index>` under Python 3.12), refinement merge/gate scripts, and small diagnostic scripts.
 - `reports/` — dated gate reports (Weeks 1–4, Batch 1, Batch 2 redesign, refinement-QC, and the related ML385 fallback context report).
 - `figures/` — manuscript figures (PNG, 300 dpi).
+- `txnr1-screen-2026-12-30/` — second independent study in this programme (added 31 Dec 2026): TXNRD1 backup-target docking screens V0+V1 (manuscript, frozen protocols, ranked CSVs, scripts, figures, poses). Both screens failed control validation; exploratory negative results only. See that folder's README. Subject differs from the Anti-ShhN VHH study above (different target/question/results); shared elements are the frozen-gate discipline and the 101-compound library.
 - `MANIFEST.md5` — MD5 checksums for every file in this repository (verify after download).
 
 ## Reproduction outline

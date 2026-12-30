@@ -1,0 +1,13 @@
+{
+ "center": [
+  -70.18566666666666,
+  79.71766666666666,
+  48.99191666666666
+ ],
+ "size": [
+  24,
+  24,
+  24
+ ],
+ "note": "centroid of chain-A Cys59+Cys64 atoms only (Sec region absent in 2J3N chain A; residues 497-499 missing). Amends prep-QC centroid."
+}
